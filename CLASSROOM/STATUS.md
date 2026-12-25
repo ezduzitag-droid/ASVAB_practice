@@ -14,6 +14,8 @@ Arithmetic Reasoning — introductory word-problem practice.
 
 - AR-003: Orange crates — incorrect; correct subtraction and some multiplication, but minimum capacity needs further practice.
 
+- AR-005: Correct numerical division (168 ÷ 12 = 14); correct unit is packages per truck, not trucks.
+
 - AR-004: Field trip buses — correct minimum and rounding up; calculator used for division. Continue written division practice.
 
 ## Learning queue
