@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-25 — AR-003 practice
+- Recorded orange crate capacity exercise and original reasoning; updated classroom records.
+
 ## 2026-12-25 — AR-002 practice
 - Recorded warehouse truck capacity exercise, including the original answer and reasoning.
 - Updated the in-progress index, gradebook and classroom status; continue whole-unit capacity practice.
