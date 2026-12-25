@@ -22,6 +22,8 @@ Arithmetic Reasoning — introductory word-problem practice.
 
 - AR-007: Correct numerical partial quotients and no remainder; 13 boxes per truck, not 13 trucks. Continue unit labeling.
 
+- AR-008: Correct; 13 rolls per restaurant, 1 left over. Units and remainder accurate.
+
 ## Learning queue
 1. Continue introductory Arithmetic Reasoning word problems.
 2. Observe percentage, ratio/proportion, fraction/decimal, and multi-step reasoning skills as they arise.
