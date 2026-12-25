@@ -12,6 +12,8 @@ Arithmetic Reasoning — introductory word-problem practice.
 - AR-002: Warehouse trucks — incorrect; subtraction was correct, but multiplication and minimum truck count need review.
 - This demonstrates success on one introductory application problem. It does not establish mastery of Arithmetic Reasoning or multiplication/division generally.
 
+- AR-003: Orange crates — incorrect; correct subtraction and some multiplication, but minimum capacity needs further practice.
+
 ## Learning queue
 1. Continue introductory Arithmetic Reasoning word problems.
 2. Observe percentage, ratio/proportion, fraction/decimal, and multi-step reasoning skills as they arise.
