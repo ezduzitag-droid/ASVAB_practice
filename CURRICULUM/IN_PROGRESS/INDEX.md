@@ -7,5 +7,6 @@
 - [AR-003 — Orange crates](../../ASSESSMENTS/AR/AR-003-orange-crates.md), incorrect; correct subtraction, minimum capacity needs review.
 - [AR-004 — Field trip buses](../../ASSESSMENTS/AR/AR-004-field-trip-buses.md), correct with calculator division; minimum capacity and rounding up applied.
 - [AR-005 — Delivery packages](../../ASSESSMENTS/AR/AR-005-delivery-packages.md), correct numerical division; answer unit needs correction to packages per truck.
+- [AR-006 — Warehouse boxes](../../ASSESSMENTS/AR/AR-006-warehouse-boxes.md), incorrect; partial quotients approach appropriate, multiplication and units need work.
 - **Next:** Continue with varied paragraph-form problems to test whether the reasoning transfers to other contexts.
 - **Caution:** One correct answer is not mastery; continue checking exact division versus rounding up.
