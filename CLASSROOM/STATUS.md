@@ -30,6 +30,8 @@ Arithmetic Reasoning — introductory word-problem practice.
 
 - AR-011: Correct; 24 packages per truck, 9 usable packages left. Place-value subtraction and partial quotients correct; subtraction wording reversed.
 
+- AR-012: Incorrect; initial subtraction correct, doubling 72 to 148 instead of 144 and miscounting groups. Correct: 28 bottles per student, 12 left.
+
 ## Learning queue
 1. Continue introductory Arithmetic Reasoning word problems.
 2. Observe percentage, ratio/proportion, fraction/decimal, and multi-step reasoning skills as they arise.
