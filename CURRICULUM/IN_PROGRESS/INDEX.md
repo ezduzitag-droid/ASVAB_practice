@@ -14,5 +14,6 @@
 - [AR-010 — Damaged apples](../../ASSESSMENTS/AR/AR-010-damaged-apples.md), incorrect final answer; valid partial-quotient method, place-value subtraction error (319 − 140 = 179).
 - [AR-011 — Warehouse packages](../../ASSESSMENTS/AR/AR-011-warehouse-packages.md), correct; 24 packages per truck, 9 left. Subtraction and remainder verified.
 - [AR-012 — School fundraiser](../../ASSESSMENTS/AR/AR-012-school-fundraiser.md), incorrect; initial subtraction correct, doubling and multiplier tracking need review.
+- [AR-013 — Food bank supplies](../../ASSESSMENTS/AR/AR-013-food-bank-supplies.md), incorrect; correct subtraction and doubling, but stopped with remainder 66 >= 24 groups. Correct: 26 remainder 18.
 - **Next:** Continue with varied paragraph-form problems to test whether the reasoning transfers to other contexts.
 - **Caution:** One correct answer is not mastery; continue checking exact division versus rounding up.
