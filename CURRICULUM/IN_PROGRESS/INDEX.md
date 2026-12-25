@@ -11,5 +11,6 @@
 - [AR-007 — Warehouse trucks](../../ASSESSMENTS/AR/AR-007-warehouse-trucks.md), correct numerical division and no remainder; unit correction needed.
 - [AR-008 — Bread rolls](../../ASSESSMENTS/AR/AR-008-bread-rolls.md), correct partial quotients, remainder and units.
 - [AR-009 — Grocery stores](../../ASSESSMENTS/AR/AR-009-grocery-stores.md), correct division, remainder and units.
+- [AR-010 — Damaged apples](../../ASSESSMENTS/AR/AR-010-damaged-apples.md), incorrect final answer; valid partial-quotient method, place-value subtraction error (319 − 140 = 179).
 - **Next:** Continue with varied paragraph-form problems to test whether the reasoning transfers to other contexts.
 - **Caution:** One correct answer is not mastery; continue checking exact division versus rounding up.
