@@ -1,0 +1,25 @@
+# Classroom Status
+
+**Last updated:** 2026-12-25  
+**Student:** One student; ASVAB preparation  
+**Overall standing:** Baseline established; insufficient evidence for a subject-level mastery claim.
+
+## Current lesson
+Arithmetic Reasoning — introductory word-problem practice.
+
+## Current evidence
+- AR-001: Paint coverage word problem — correct answer and sound whole-unit reasoning.
+- This demonstrates success on one introductory application problem. It does not establish mastery of Arithmetic Reasoning or multiplication/division generally.
+
+## Learning queue
+1. Continue introductory Arithmetic Reasoning word problems.
+2. Observe percentage, ratio/proportion, fraction/decimal, and multi-step reasoning skills as they arise.
+3. Establish a baseline in Mathematics Knowledge and the verbal sections when the student chooses to practice them.
+
+## Next teacher action
+When the student asks to resume practice, give one appropriately leveled paragraph-form Arithmetic Reasoning problem. Do not reveal the answer before the student attempts it. If the student asks to organize or discuss the repository instead, do not start a problem.
+
+## Current learning-state folders
+- Needs work: no topic formally assessed as a weakness yet; baseline is incomplete.
+- In progress: Arithmetic Reasoning — introductory word problems.
+- Mastered: none yet. One correct attempt is not sufficient evidence.
