@@ -14,6 +14,8 @@ Arithmetic Reasoning — introductory word-problem practice.
 
 - AR-003: Orange crates — incorrect; correct subtraction and some multiplication, but minimum capacity needs further practice.
 
+- AR-004: Field trip buses — correct minimum and rounding up; calculator used for division. Continue written division practice.
+
 ## Learning queue
 1. Continue introductory Arithmetic Reasoning word problems.
 2. Observe percentage, ratio/proportion, fraction/decimal, and multi-step reasoning skills as they arise.
