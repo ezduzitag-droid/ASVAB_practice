@@ -28,6 +28,8 @@ Arithmetic Reasoning — introductory word-problem practice.
 
 - AR-010: Incorrect final answer; removed damaged apples correctly and used valid partial quotients, but 319 − 140 was miscalculated. Correct: 22 apples per store, 11 usable apples left. Review subtraction and final verification.
 
+- AR-011: Correct; 24 packages per truck, 9 usable packages left. Place-value subtraction and partial quotients correct; subtraction wording reversed.
+
 ## Learning queue
 1. Continue introductory Arithmetic Reasoning word problems.
 2. Observe percentage, ratio/proportion, fraction/decimal, and multi-step reasoning skills as they arise.
