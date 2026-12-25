@@ -5,7 +5,7 @@ This is a record of known scores, not a guess about ability. Practice, quizzes, 
 ## Summary
 - Official ASVAB/AFQT scores recorded: none.
 - Scored quizzes or formal tests recorded: none.
-- Conversational practice attempts recorded: 12.
+- Conversational practice attempts recorded: 13.
 - Correct conversational practice attempts: 7.
 
 ## Practice ledger
