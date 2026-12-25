@@ -13,5 +13,6 @@
 - [AR-009 — Grocery stores](../../ASSESSMENTS/AR/AR-009-grocery-stores.md), correct division, remainder and units.
 - [AR-010 — Damaged apples](../../ASSESSMENTS/AR/AR-010-damaged-apples.md), incorrect final answer; valid partial-quotient method, place-value subtraction error (319 − 140 = 179).
 - [AR-011 — Warehouse packages](../../ASSESSMENTS/AR/AR-011-warehouse-packages.md), correct; 24 packages per truck, 9 left. Subtraction and remainder verified.
+- [AR-012 — School fundraiser](../../ASSESSMENTS/AR/AR-012-school-fundraiser.md), incorrect; initial subtraction correct, doubling and multiplier tracking need review.
 - **Next:** Continue with varied paragraph-form problems to test whether the reasoning transfers to other contexts.
 - **Caution:** One correct answer is not mastery; continue checking exact division versus rounding up.
