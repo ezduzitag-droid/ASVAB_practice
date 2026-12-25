@@ -5,7 +5,7 @@ This is a record of known scores, not a guess about ability. Practice, quizzes, 
 ## Summary
 - Official ASVAB/AFQT scores recorded: none.
 - Scored quizzes or formal tests recorded: none.
-- Conversational practice attempts recorded: 5.
+- Conversational practice attempts recorded: 6.
 - Correct conversational practice attempts: 3.
 
 ## Practice ledger
@@ -18,5 +18,7 @@ This is a record of known scores, not a guess about ability. Practice, quizzes, 
 | [AR-004 — Field trip buses](ASSESSMENTS/AR/AR-004-field-trip-buses.md) | AR | Practice exercise | Correct (calculator used) | Not assigned |
 
 | [AR-005 — Delivery packages](ASSESSMENTS/AR/AR-005-delivery-packages.md) | AR | Practice exercise | Correct (unit correction) | Not assigned |
+
+| [AR-006 — Warehouse boxes](ASSESSMENTS/AR/AR-006-warehouse-boxes.md) | AR | Practice exercise | Incorrect | Not assigned |
 
 Do not calculate a percentage or letter grade from unscored conversational practice. Do not equate a correct attempt with mastery.
