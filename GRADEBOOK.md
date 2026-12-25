@@ -5,7 +5,7 @@ This is a record of known scores, not a guess about ability. Practice, quizzes, 
 ## Summary
 - Official ASVAB/AFQT scores recorded: none.
 - Scored quizzes or formal tests recorded: none.
-- Conversational practice attempts recorded: 2.
+- Conversational practice attempts recorded: 3.
 - Correct conversational practice attempts: 1.
 
 ## Practice ledger
@@ -13,5 +13,6 @@ This is a record of known scores, not a guess about ability. Practice, quizzes, 
 |---|---|---|---|---|
 | [AR-001 — Paint coverage](ASSESSMENTS/AR/AR-001-paint-coverage.md) | AR | Practice exercise | Correct | Not assigned |
 | [AR-002 — Warehouse trucks](ASSESSMENTS/AR/AR-002-warehouse-trucks.md) | AR | Practice exercise | Incorrect | Not assigned |
+| [AR-003 — Orange crates](ASSESSMENTS/AR/AR-003-orange-crates.md) | AR | Practice exercise | Incorrect | Not assigned |
 
 Do not calculate a percentage or letter grade from unscored conversational practice. Do not equate a correct attempt with mastery.
