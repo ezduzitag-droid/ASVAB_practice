@@ -18,6 +18,8 @@ Arithmetic Reasoning — introductory word-problem practice.
 
 - AR-004: Field trip buses — correct minimum and rounding up; calculator used for division. Continue written division practice.
 
+- AR-006: Incorrect; partial quotients strategy appropriate, but multiplication and units need work. Correct: 15 boxes per truck, 5 left over. Practice building multiples by addition.
+
 ## Learning queue
 1. Continue introductory Arithmetic Reasoning word problems.
 2. Observe percentage, ratio/proportion, fraction/decimal, and multi-step reasoning skills as they arise.
