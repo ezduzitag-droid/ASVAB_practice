@@ -35,3 +35,8 @@ The student chose division and obtained the correct numerical result. The final 
 
 ## Next step
 Continue varied equal-sharing problems, checking units and using multiplication to verify division. One success does not establish mastery.
+
+## Student clarification — 2026-12-25
+The student explained that they created 12 groups, initially counted individually, then counted by twos to distribute 168 packages faster. They report that this is a method learned in elementary school and that they do not know a quick mental division method. They intended 14 per group, though the original answer said delivery trucks.
+
+Teaching response: explained partial quotients using 168 = 120 + 48, then 120 ÷ 12 = 10 and 48 ÷ 12 = 4. This was instruction, not an independent attempt. Next practice: use friendly multiples of the divisor and check the answer unit.
