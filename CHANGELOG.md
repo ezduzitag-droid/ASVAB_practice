@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-25 — AR-010 practice
+- Recorded original reasoning and subtraction error; updated gradebook, in-progress index and classroom status.
+
 ## 2026-12-25 — AR-009 practice
 - Recorded correct grocery stores exercise; updated index, gradebook and status.
 
