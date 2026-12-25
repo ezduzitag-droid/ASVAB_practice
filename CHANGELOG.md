@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-25 — AR-007 practice
+- Recorded correct numerical division with unit correction; updated index, gradebook and status.
+
 ## 2026-12-25 — AR-006 practice
 - Recorded warehouse boxes attempt and reasoning; updated index, gradebook and status.
 
