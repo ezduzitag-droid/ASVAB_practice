@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-25 — AR-002 practice
+- Recorded warehouse truck capacity exercise, including the original answer and reasoning.
+- Updated the in-progress index, gradebook and classroom status; continue whole-unit capacity practice.
+
 ## 2026-12-25 — Initial learning system
 - Established the repository as the single source of truth for ASVAB preparation.
 - Added mandatory AI tutor rules and a defined file-placement policy.
