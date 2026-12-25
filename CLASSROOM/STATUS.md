@@ -24,6 +24,8 @@ Arithmetic Reasoning — introductory word-problem practice.
 
 - AR-008: Correct; 13 rolls per restaurant, 1 left over. Units and remainder accurate.
 
+- AR-009: Correct; 14 apples per store, 8 left over. Fixed group count and units maintained.
+
 ## Learning queue
 1. Continue introductory Arithmetic Reasoning word problems.
 2. Observe percentage, ratio/proportion, fraction/decimal, and multi-step reasoning skills as they arise.
