@@ -9,6 +9,7 @@ Arithmetic Reasoning — introductory word-problem practice.
 
 ## Current evidence
 - AR-001: Paint coverage word problem — correct answer and sound whole-unit reasoning.
+- AR-002: Warehouse trucks — incorrect; subtraction was correct, but multiplication and minimum truck count need review.
 - This demonstrates success on one introductory application problem. It does not establish mastery of Arithmetic Reasoning or multiplication/division generally.
 
 ## Learning queue
