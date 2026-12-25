@@ -9,5 +9,6 @@
 - [AR-005 — Delivery packages](../../ASSESSMENTS/AR/AR-005-delivery-packages.md), correct numerical division; answer unit needs correction to packages per truck.
 - [AR-006 — Warehouse boxes](../../ASSESSMENTS/AR/AR-006-warehouse-boxes.md), incorrect; partial quotients approach appropriate, multiplication and units need work.
 - [AR-007 — Warehouse trucks](../../ASSESSMENTS/AR/AR-007-warehouse-trucks.md), correct numerical division and no remainder; unit correction needed.
+- [AR-008 — Bread rolls](../../ASSESSMENTS/AR/AR-008-bread-rolls.md), correct partial quotients, remainder and units.
 - **Next:** Continue with varied paragraph-form problems to test whether the reasoning transfers to other contexts.
 - **Caution:** One correct answer is not mastery; continue checking exact division versus rounding up.
