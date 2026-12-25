@@ -20,6 +20,8 @@ Arithmetic Reasoning — introductory word-problem practice.
 
 - AR-006: Incorrect; partial quotients strategy appropriate, but multiplication and units need work. Correct: 15 boxes per truck, 5 left over. Practice building multiples by addition.
 
+- AR-007: Correct numerical partial quotients and no remainder; 13 boxes per truck, not 13 trucks. Continue unit labeling.
+
 ## Learning queue
 1. Continue introductory Arithmetic Reasoning word problems.
 2. Observe percentage, ratio/proportion, fraction/decimal, and multi-step reasoning skills as they arise.
