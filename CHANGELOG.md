@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-25 — AR-005 practice
+- Recorded correct numerical division and corrected the answer unit; updated index, gradebook and classroom status.
+
 ## 2026-12-25 — AR-004 practice
 - Recorded field trip buses, correct with calculator-assisted division; updated index, gradebook and classroom status.
 
