@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-25 — AR-011 practice
+- Recorded correct warehouse packages exercise and original reasoning; updated gradebook, index and status.
+
 ## 2026-12-25 — AR-010 practice
 - Recorded original reasoning and subtraction error; updated gradebook, in-progress index and classroom status.
 
