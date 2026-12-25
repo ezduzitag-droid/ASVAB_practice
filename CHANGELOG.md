@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-25 — AR-013 practice
+- Recorded original reasoning and premature remainder stop; updated gradebook, index and status.
+
 ## 2026-12-25 — AR-012 practice
 - Recorded original reasoning and doubling error; updated gradebook, index and status.
 
