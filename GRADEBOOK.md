@@ -5,8 +5,8 @@ This is a record of known scores, not a guess about ability. Practice, quizzes, 
 ## Summary
 - Official ASVAB/AFQT scores recorded: none.
 - Scored quizzes or formal tests recorded: none.
-- Conversational practice attempts recorded: 8.
-- Correct conversational practice attempts: 5.
+- Conversational practice attempts recorded: 9.
+- Correct conversational practice attempts: 6.
 
 ## Practice ledger
 | Assessment | Subject | Type | Result | Score |
@@ -24,5 +24,7 @@ This is a record of known scores, not a guess about ability. Practice, quizzes, 
 | [AR-007 — Warehouse trucks](ASSESSMENTS/AR/AR-007-warehouse-trucks.md) | AR | Practice exercise | Correct (unit correction) | Not assigned |
 
 | [AR-008 — Bread rolls](ASSESSMENTS/AR/AR-008-bread-rolls.md) | AR | Practice exercise | Correct | Not assigned |
+
+| [AR-009 — Grocery stores](ASSESSMENTS/AR/AR-009-grocery-stores.md) | AR | Practice exercise | Correct | Not assigned |
 
 Do not calculate a percentage or letter grade from unscored conversational practice. Do not equate a correct attempt with mastery.
