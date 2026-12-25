@@ -26,6 +26,8 @@ Arithmetic Reasoning — introductory word-problem practice.
 
 - AR-009: Correct; 14 apples per store, 8 left over. Fixed group count and units maintained.
 
+- AR-010: Incorrect final answer; removed damaged apples correctly and used valid partial quotients, but 319 − 140 was miscalculated. Correct: 22 apples per store, 11 usable apples left. Review subtraction and final verification.
+
 ## Learning queue
 1. Continue introductory Arithmetic Reasoning word problems.
 2. Observe percentage, ratio/proportion, fraction/decimal, and multi-step reasoning skills as they arise.
