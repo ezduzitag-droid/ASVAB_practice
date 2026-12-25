@@ -4,5 +4,6 @@
 - **State:** In progress; baseline stage.
 - **Evidence:** [AR-001 — Paint coverage](../../ASSESSMENTS/AR/AR-001-paint-coverage.md), answered correctly.
 - [AR-002 — Warehouse trucks](../../ASSESSMENTS/AR/AR-002-warehouse-trucks.md), incorrect; subtraction correct, multiplication and minimum capacity need review.
+- [AR-003 — Orange crates](../../ASSESSMENTS/AR/AR-003-orange-crates.md), incorrect; correct subtraction, minimum capacity needs review.
 - **Next:** Continue with varied paragraph-form problems to test whether the reasoning transfers to other contexts.
 - **Caution:** One correct answer is not mastery; continue checking exact division versus rounding up.
