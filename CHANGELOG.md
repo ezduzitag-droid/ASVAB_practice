@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-25 — AR-004 practice
+- Recorded field trip buses, correct with calculator-assisted division; updated index, gradebook and classroom status.
+
 ## 2026-12-25 — AR-003 practice
 - Recorded orange crate capacity exercise and original reasoning; updated classroom records.
 
