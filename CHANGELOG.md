@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-25 — AR-008 practice
+- Recorded correct bread rolls exercise; updated index, gradebook and status.
+
 ## 2026-12-25 — AR-007 practice
 - Recorded correct numerical division with unit correction; updated index, gradebook and status.
 
